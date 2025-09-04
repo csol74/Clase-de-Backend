@@ -2,6 +2,10 @@
 
 use Illuminate\Support\Facades\Route;
 
+Route::get('/contacto', function(){
+    return view("formulario");
+});
+
 Route::get('/', function () {
     echo "*************Variables y Tipos de Variables************<br><br>";
     $name = "Cesar Solano"; // var string
@@ -46,7 +50,7 @@ Route::get('/', function () {
         ],
         "Pantalon" => [
             "name" => "Pantalon",
-            "precio" => 22.5,
+            "price" => 22.5,
             "stock" => 50,
             "isActive" => true
         ]
@@ -59,7 +63,7 @@ Route::get('/', function () {
         echo $lista[$i] . "<br>";
     }
     foreach ($listProduct as $product) {
-        echo $product["name"] . " - " . $product["precio"] . "<br>";
+        echo $product["name"] . " - " . $product["price"] . "<br>";
     }
 });
 
