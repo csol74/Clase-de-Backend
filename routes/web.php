@@ -12,4 +12,18 @@ Route::get('/', function () {
     echo "<br>";
     echo "Mi nombre es $name, tengo $age y mido $height metros <br>";
 
+    echo"*************Estructuras de Control************<br><br>";
+    echo "<br>";
+    $message= "Hola soy $name";
+    if ($age >=18) {
+        $message .=", Eres Mayor de edad <br>";
+    } else if($age>50){
+        $message .=", Eres Adulto Mayor <br>";
+    }else {
+        $message .=", Eres Menor de Edad <br>";
+    }
+    $message .= " " .($isLogin? "Ya estas logueado":"No Estas logueado")."<br>";
+    echo $message;
+
+
 });
